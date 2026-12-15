@@ -1,0 +1,57 @@
+{
+  "units": "mm",
+  "assembled_dimensions": [
+    160.0,
+    110.0,
+    45.0
+  ],
+  "lid_clearance_per_side": 0.3,
+  "lid_base_intersection_mm3": -5.760154045365493e-14,
+  "tray_base_intersection_mm3": -3.201263615358694e-16,
+  "parts": {
+    "01_base_con_aberturas": {
+      "dimensions_mm": [
+        160.0,
+        110.0,
+        42.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 117537.20373954199,
+      "triangles": 9066
+    },
+    "02_tapa": {
+      "dimensions_mm": [
+        160.0,
+        110.0,
+        6.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 54468.597304938805,
+      "triangles": 3836
+    },
+    "03_bandeja_universal": {
+      "dimensions_mm": [
+        136.0,
+        86.0,
+        2.4000000953674316
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 27396.547099664323,
+      "triangles": 5210
+    },
+    "04_base_cerrada_para_perforar": {
+      "dimensions_mm": [
+        160.0,
+        110.0,
+        42.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 119014.62873648356,
+      "triangles": 5942
+    }
+  }
+}

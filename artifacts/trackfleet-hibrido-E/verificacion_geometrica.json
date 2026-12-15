@@ -1,0 +1,39 @@
+{
+  "01_base_gps_lora": {
+    "dimensions_mm": [
+      160.0,
+      110.0,
+      38.0
+    ],
+    "watertight": true,
+    "volume_mm3": 77033.64122330282,
+    "triangles": 3672
+  },
+  "02_tapa": {
+    "dimensions_mm": [
+      160.0,
+      110.0,
+      4.0
+    ],
+    "watertight": true,
+    "volume_mm3": 36235.03275964384,
+    "triangles": 1608
+  },
+  "03_base_cerrada_opcional": {
+    "dimensions_mm": [
+      160.0,
+      110.0,
+      38.0
+    ],
+    "watertight": true,
+    "volume_mm3": 77928.92206020122,
+    "triangles": 2352
+  },
+  "assembled_mm": [
+    160,
+    110,
+    40
+  ],
+  "lid_clearance_per_side_mm": 0.3,
+  "base_lid_intersection_mm3": -3.9481431497604205e-13
+}

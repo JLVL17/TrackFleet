@@ -1,0 +1,1158 @@
+:root {
+  --muted: #66756f;
+  --border: #e2e9e5;
+}
+[data-accent='ocean'] {
+  --green: #1c7396;
+  --dark: #132d3c;
+}
+[data-accent='violet'] {
+  --green: #7356aa;
+  --dark: #282039;
+}
+.sidebar {
+  background: var(--dark);
+  padding-top: 25px;
+  overflow-y: auto;
+}
+.nav-link.active {
+  background: #ffffff12;
+  border: 1px solid #ffffff0d;
+  box-shadow: inset 3px 0 #e99462;
+}
+.sidebar-bottom {
+  margin-top: auto;
+  padding-top: 25px;
+}
+.sidebar-footer strong {
+  max-width: 125px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.sidebar .network-card {
+  margin-bottom: 12px;
+}
+.topbar {
+  background: #ffffffef;
+  backdrop-filter: blur(14px);
+}
+.session-role {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  color: var(--green);
+  background: #edf4ef;
+  padding: 7px 10px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+.account-avatar {
+  object-fit: cover;
+  flex-shrink: 0;
+}
+.profile-name {
+  font-size: 12px;
+  font-weight: 600;
+}
+.topbar-profile {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.logout-button {
+  color: #66756f;
+}
+.page-content {
+  max-width: 1800px;
+  margin: 0 auto;
+}
+.content-card,
+.metrics-grid > div,
+.route-card {
+  box-shadow: 0 4px 20px #203a2a04;
+  border-color: var(--border);
+}
+.dashboard-welcome {
+  margin-bottom: 25px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 18px;
+  min-height: 185px;
+  padding: 30px 35px;
+  color: white;
+  background:
+    linear-gradient(90deg, #142b2cf2 0%, #142b2cd9 38%, #142b2c10 100%),
+    url('/images/andes-truck.png') center 58% / cover;
+}
+.dashboard-welcome h2 {
+  font-size: 25px;
+  letter-spacing: -0.7px;
+  margin: 8px 0;
+}
+.dashboard-welcome p {
+  max-width: 390px;
+  color: #e1eae6;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.dashboard-welcome .eyebrow {
+  color: #f0b28d;
+  font-size: 10px;
+}
+.dashboard-welcome a {
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+  font-size: 12px;
+  margin-top: 16px;
+  font-weight: 600;
+  color: white;
+}
+.mini-truck-photo {
+  width: 47px;
+  height: 41px;
+  object-fit: cover;
+  object-position: 76% center;
+  border-radius: 9px;
+  flex-shrink: 0;
+}
+.catalog-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+.catalog-heading > .primary-button {
+  flex-shrink: 0;
+}
+.catalog-heading .page-heading {
+  margin-bottom: 25px;
+}
+.catalog-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+.catalog-toolbar > .search-input {
+  flex: 1;
+  min-width: 220px;
+  max-width: 480px;
+  background: white;
+}
+.catalog-toolbar > span {
+  margin-left: auto;
+  font-size: 12px;
+  color: var(--muted);
+}
+.vehicle-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+.fleet-vehicle-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 17px;
+  overflow: hidden;
+  transition:
+    box-shadow 0.2s,
+    transform 0.2s;
+}
+.fleet-vehicle-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px #1c362012;
+}
+.vehicle-photo-button {
+  width: 100%;
+  height: 168px;
+  position: relative;
+  overflow: hidden;
+  display: block;
+  background: #dce5e6;
+  text-align: left;
+}
+.vehicle-photo-button img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 76% 56%;
+  transition: transform 0.4s;
+}
+.vehicle-photo-button:hover img {
+  transform: scale(1.04);
+}
+.photo-unit {
+  position: absolute;
+  left: 16px;
+  bottom: 13px;
+  color: white;
+  background: #162a27d9;
+  border: 1px solid #ffffff3b;
+  border-radius: 6px;
+  padding: 5px 10px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+.vehicle-card-content {
+  padding: 20px;
+}
+.vehicle-card-title {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: flex-start;
+}
+.vehicle-card-title h2 {
+  font-size: 15px;
+  line-height: 1.5;
+}
+.vehicle-card-title p {
+  color: var(--muted);
+  font-size: 11px;
+  margin-top: 4px;
+}
+.vehicle-card-title .status-badge {
+  font-size: 9px;
+  padding: 5px 7px;
+  flex-shrink: 0;
+}
+.vehicle-driver-line {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 17px 0;
+  margin: 15px 0 0;
+  border-top: 1px solid #eef1ef;
+}
+.vehicle-driver-line .avatar {
+  width: 32px;
+  height: 32px;
+  font-size: 10px;
+}
+.vehicle-driver-line strong {
+  font-size: 12px;
+  display: block;
+}
+.vehicle-driver-line small {
+  font-size: 10px;
+  color: var(--muted);
+  margin-top: 3px;
+  display: block;
+}
+.vehicle-card-route {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  margin: 0 0 15px;
+}
+.vehicle-card-route svg {
+  color: #97aaa0;
+  flex-shrink: 0;
+}
+.vehicle-card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+  font-size: 10px;
+  color: var(--muted);
+}
+.row-actions {
+  display: flex;
+  gap: 3px;
+  align-items: center;
+}
+.row-actions .icon-button {
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+}
+.row-actions .icon-button:hover {
+  background: #f0f4f1;
+}
+.danger-text {
+  color: #ba4f49;
+}
+.danger-button {
+  background: #b8403e;
+  color: white;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 11px 17px;
+  display: inline-flex;
+  justify-content: center;
+  gap: 8px;
+}
+.danger-button:hover {
+  background: #9c3232;
+}
+.managed-route h2 {
+  font-size: 17px;
+  margin: 18px 0 8px;
+  line-height: 1.5;
+}
+.managed-route {
+  cursor: default;
+}
+.managed-route > strong {
+  font-size: 22px;
+  display: block;
+  margin: 15px 0;
+}
+.managed-route .route-card-header {
+  gap: 8px;
+}
+.managed-route .route-card-header .count-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.managed-route .row-actions {
+  margin-left: auto;
+}
+.managed-route > small {
+  display: block;
+  font-size: 10px;
+  color: var(--muted);
+  margin-top: 15px;
+}
+.route-notes {
+  min-height: 34px;
+  line-height: 1.5;
+}
+.user-table-name {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.user-table-name .avatar {
+  width: 36px;
+  height: 36px;
+}
+.role-pill {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  font-size: 11px;
+  color: #456151;
+}
+.role-pill.admin {
+  color: #755c9a;
+}
+.account-state {
+  font-size: 11px;
+  color: #8a665f;
+  background: #f5efec;
+  padding: 5px 9px;
+  border-radius: 20px;
+}
+.account-state.active {
+  color: #277755;
+  background: #eaf5ed;
+}
+.fleet-table td > small {
+  margin-top: 8px;
+}
+.fleet-table small {
+  overflow-wrap: anywhere;
+}
+.empty-state {
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 55px 20px;
+}
+.vehicle-editor-photo {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  object-position: 75% 55%;
+  border-radius: 12px;
+  margin: 18px 0 0;
+}
+.editor-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 23px;
+}
+.editor-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #43554c;
+}
+.editor-form input:not([type='file']),
+.editor-form select,
+.editor-form textarea {
+  width: 100%;
+  border: 1px solid #dce5df;
+  background: #fbfcfb;
+  border-radius: 8px;
+  padding: 11px 12px;
+  min-height: 43px;
+  font-size: 13px;
+  font-weight: 400;
+  color: #253e32;
+}
+.editor-form input:disabled {
+  color: #75857b;
+  background: #eef2ef;
+}
+.editor-form textarea {
+  resize: vertical;
+}
+.editor-form .form-grid {
+  gap: 16px;
+}
+.editor-form .form-hint,
+.editor-form fieldset > small {
+  font-size: 11px;
+  color: var(--muted);
+  font-weight: 400;
+  line-height: 1.65;
+}
+.editor-form .editor-actions {
+  margin-top: 8px;
+}
+.editor-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  margin-top: 24px;
+}
+.editor-form fieldset {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.editor-form legend {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 0 6px;
+}
+.photo-picker,
+.profile-upload > label {
+  position: relative;
+  cursor: pointer;
+  display: inline-flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+.photo-picker input,
+.profile-upload input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+  width: 100%;
+}
+.profile-editor {
+  max-width: 850px;
+  padding: 27px;
+  margin: 0 0 30px;
+}
+.profile-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.profile-heading svg {
+  color: var(--green);
+}
+.profile-heading h2 {
+  font-size: 19px;
+}
+.profile-heading p {
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 5px;
+}
+.profile-upload {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.profile-upload > .avatar {
+  width: 66px;
+  height: 66px;
+  font-size: 19px;
+}
+.saved-message {
+  font-size: 12px;
+  color: var(--green);
+}
+.modal .profile-editor {
+  border: 0;
+  padding: 18px 0 0;
+  margin: 0;
+  box-shadow: none;
+}
+.modal {
+  max-height: 90dvh;
+  overflow-y: auto;
+}
+.modal .editor-form .vehicle-editor-photo {
+  margin-top: 0;
+}
+.unassigned-driver {
+  min-height: 75vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 18px;
+  padding: 30px;
+}
+.unassigned-driver h1 {
+  font-size: 26px;
+}
+.unassigned-driver p {
+  max-width: 440px;
+  color: var(--muted);
+}
+.auth-loading,
+.first-access {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 25px;
+  padding: 35px 20px;
+  background: #eef3f0;
+}
+.auth-loading .brand,
+.first-access > .brand {
+  color: var(--dark);
+}
+.first-access > .profile-editor {
+  width: 100%;
+  max-width: 620px;
+}
+.login-page {
+  min-height: 100dvh;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+}
+.login-story {
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 100dvh;
+  padding: 45px 55px;
+  background:
+    linear-gradient(0deg, #101f25c9, #13272c20 65%, #10242cd9),
+    url('/images/andes-truck.png') 66% center/cover;
+}
+.login-story > div:nth-child(2) {
+  margin: auto 0 60px;
+}
+.login-kicker {
+  font-size: 10px;
+  letter-spacing: 2.6px;
+  color: #f7c19d;
+  font-weight: 600;
+}
+.login-story h1 {
+  font-size: clamp(42px, 5vw, 76px);
+  font-weight: 750;
+  letter-spacing: -3px;
+  line-height: 1.08;
+  margin: 20px 0;
+  color: white;
+}
+.login-story p {
+  max-width: 320px;
+  font-size: 14px;
+  line-height: 1.8;
+  color: #e0e7e8;
+}
+.login-pills {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 28px;
+}
+.login-pills span {
+  font-size: 10px;
+  letter-spacing: 0.2px;
+  background: #ffffff12;
+  border: 1px solid #ffffff30;
+  border-radius: 20px;
+  padding: 8px 12px;
+  backdrop-filter: blur(5px);
+}
+.login-story > small {
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #e2e8e6;
+}
+.login-panel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background: #fafcfb;
+  padding: 45px;
+}
+.login-form-wrap {
+  max-width: 380px;
+  width: 100%;
+  margin: auto 0;
+}
+.login-lock {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 16px;
+  background: #e8f2eb;
+  color: var(--green);
+  margin-bottom: 30px;
+}
+.login-form-wrap > .eyebrow {
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+.login-form-wrap h2 {
+  font-size: 32px;
+  letter-spacing: -1px;
+  margin: 10px 0;
+}
+.login-form-wrap > p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+.login-form-wrap .editor-form {
+  margin-top: 32px;
+  gap: 22px;
+}
+.login-submit {
+  width: 100%;
+  justify-content: space-between !important;
+  padding: 14px 18px !important;
+  font-size: 13px !important;
+}
+.password-field {
+  position: relative;
+}
+.password-field input {
+  padding-right: 45px !important;
+}
+.password-field button {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  color: #738278;
+}
+.login-security {
+  display: flex;
+  gap: 9px;
+  color: #63816f;
+  align-items: center;
+  font-size: 11px;
+  margin-top: 25px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+}
+.login-security svg {
+  flex-shrink: 0;
+}
+.login-form-wrap .login-help {
+  font-size: 11px;
+  line-height: 1.7;
+  margin-top: 35px;
+}
+.login-panel > small {
+  font-size: 10px;
+  color: #7a8980;
+  margin-top: 35px;
+}
+.floating-assistant {
+  position: fixed;
+  right: 27px;
+  bottom: 25px;
+  z-index: 70;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 14px;
+}
+.assistant-launcher {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  color: white;
+  padding: 14px 19px;
+  border-radius: 30px;
+  background: var(--green);
+  box-shadow: 0 7px 25px #183e293d;
+  font-size: 12px;
+  font-weight: 600;
+  border: 1px solid #ffffff55;
+}
+.assistant-launcher:hover {
+  filter: brightness(1.08);
+  transform: translateY(-2px);
+}
+.assistant-launcher i {
+  height: 6px;
+  width: 6px;
+  border-radius: 50%;
+  background: #bfedcd;
+}
+.assistant-launcher.opened {
+  padding: 11px 17px;
+}
+.assistant-window {
+  width: 405px;
+  max-width: calc(100vw - 30px);
+  height: min(625px, calc(100dvh - 115px));
+  background: #fff;
+  box-shadow: 0 18px 80px #163c2c29;
+  border: 1px solid #d8e4db;
+  border-radius: 19px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.assistant-window > header {
+  background: var(--dark);
+  color: white;
+  display: flex;
+  gap: 11px;
+  align-items: center;
+  padding: 18px 16px;
+}
+.assistant-symbol {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: #ffffff14;
+  color: #f3b58b;
+}
+.assistant-window > header > div {
+  flex: 1;
+}
+.assistant-window header strong {
+  font-size: 13px;
+  display: block;
+}
+.assistant-window header small {
+  font-size: 9px;
+  color: #c2d4c8;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 6px;
+}
+.assistant-window header .icon-button {
+  color: #c6d7cc;
+}
+.assistant-privacy {
+  background: #f0f6f2;
+  color: #547260;
+  font-size: 9px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 17px;
+}
+.copilot-messages {
+  overflow-y: auto;
+  flex: 1;
+  padding: 20px 17px;
+  overscroll-behavior: contain;
+}
+.copilot-welcome {
+  padding: 18px 9px;
+  text-align: center;
+}
+.copilot-welcome > svg {
+  color: #d38d62;
+  margin: 0 auto 13px;
+}
+.copilot-welcome h3 {
+  font-size: 20px;
+  margin-bottom: 11px;
+}
+.copilot-welcome p {
+  font-size: 12px;
+  line-height: 1.8;
+  color: #637c6c;
+  max-width: 280px;
+  margin: auto;
+}
+.copilot-welcome small {
+  font-size: 10px;
+  line-height: 1.7;
+  display: block;
+  color: #7b8a81;
+  margin: 18px auto 0;
+  max-width: 270px;
+}
+.copilot-exchange {
+  margin-bottom: 20px;
+}
+.copilot-question {
+  margin-left: 35px !important;
+  background: #eaf2ed;
+  border-radius: 13px 13px 2px 13px;
+  padding: 11px 14px;
+  font-size: 12px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.copilot-answer {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  margin-top: 16px;
+}
+.copilot-answer > svg {
+  flex-shrink: 0;
+  color: var(--green);
+  margin-top: 4px;
+}
+.copilot-answer p {
+  white-space: pre-wrap;
+  font-size: 11px;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+.copilot-exchange time {
+  font-size: 8px;
+  display: block;
+  margin: 7px 0 0 25px;
+  color: #7b8b80;
+}
+.copilot-thinking {
+  color: var(--green);
+  font-size: 11px;
+}
+.copilot-suggestions {
+  display: flex;
+  gap: 6px;
+  padding: 9px 14px;
+  overflow-x: auto;
+  flex-shrink: 0;
+}
+.copilot-suggestions button {
+  white-space: nowrap;
+  border: 1px solid #dfe8e1;
+  border-radius: 20px;
+  padding: 6px 9px;
+  font-size: 9px;
+  color: var(--green);
+  background: #fcfdfc;
+}
+.assistant-window > form {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px 15px;
+  border-top: 1px solid #edf1ee;
+}
+.assistant-window > form input {
+  flex: 1;
+  min-width: 0;
+  font-size: 12px;
+  border: 1px solid #e2e9e4;
+  border-radius: 9px;
+  padding: 12px;
+  outline-offset: 0;
+}
+.assistant-window > form button {
+  padding: 11px;
+  border-radius: 9px;
+}
+.assistant-window > .inline-error {
+  font-size: 11px;
+  margin: 0 14px 8px;
+}
+.simulation-live-bar {
+  border-radius: 9px;
+}
+.settings-card {
+  margin-top: 22px;
+}
+@media (min-width: 1600px) {
+  .vehicle-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+@media (max-width: 1200px) {
+  .vehicle-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .login-story {
+    padding: 35px;
+  }
+  .session-role {
+    display: none;
+  }
+}
+@media (max-width: 768px) {
+  .catalog-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0;
+    margin-bottom: 23px;
+  }
+  .catalog-heading .page-heading {
+    margin-bottom: 18px;
+  }
+  .catalog-toolbar {
+    gap: 10px;
+  }
+  .catalog-toolbar .search-input {
+    max-width: none;
+    flex-basis: 100%;
+  }
+  .catalog-toolbar > span {
+    margin-left: 0;
+  }
+  .vehicle-grid {
+    gap: 15px;
+  }
+  .vehicle-card-content {
+    padding: 15px;
+  }
+  .vehicle-card-title {
+    flex-direction: column;
+    gap: 9px;
+  }
+  .vehicle-photo-button {
+    height: 140px;
+  }
+  .floating-assistant {
+    right: 15px;
+    bottom: 83px;
+  }
+  .assistant-window {
+    height: min(580px, calc(100dvh - 165px));
+  }
+  .assistant-launcher {
+    padding: 12px 16px;
+  }
+  .dashboard-welcome {
+    padding: 23px;
+    min-height: 180px;
+    background-position: 70% center;
+  }
+  .dashboard-welcome p {
+    max-width: 250px;
+    font-size: 11px;
+  }
+  .profile-name,
+  .breadcrumb-root {
+    display: none;
+  }
+  .profile-editor {
+    padding: 22px;
+  }
+  .login-page {
+    grid-template-columns: 1fr;
+  }
+  .login-story {
+    min-height: 270px;
+    padding: 27px;
+    background-position: 65% 55%;
+  }
+  .login-story > div:nth-child(2) {
+    margin: 40px 0 0;
+  }
+  .login-story h1 {
+    font-size: 37px;
+    letter-spacing: -1.5px;
+    margin: 12px 0;
+  }
+  .login-story h1 br {
+    display: none;
+  }
+  .login-story p,
+  .login-story > small,
+  .login-pills {
+    display: none;
+  }
+  .login-panel {
+    padding: 35px 25px;
+    min-height: 540px;
+  }
+  .login-lock {
+    display: none;
+  }
+  .login-form-wrap h2 {
+    font-size: 27px;
+  }
+  .login-form-wrap .editor-form {
+    margin-top: 23px;
+    gap: 18px;
+  }
+  .login-help {
+    margin-top: 22px !important;
+  }
+  .first-access {
+    padding: 25px 15px;
+  }
+  .editor-actions {
+    flex-wrap: wrap;
+  }
+  .modal .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 450px) {
+  .vehicle-grid {
+    grid-template-columns: 1fr;
+  }
+  .vehicle-card-title {
+    flex-direction: row;
+  }
+  .vehicle-photo-button {
+    height: 175px;
+  }
+  .assistant-launcher span {
+    display: none;
+  }
+  .assistant-window {
+    width: calc(100vw - 30px);
+  }
+  .topbar-actions {
+    gap: 8px !important;
+  }
+  .topbar {
+    padding-left: 15px !important;
+    padding-right: 15px !important;
+  }
+  .catalog-toolbar .filter-select {
+    max-width: 100%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+.copilot-only .floating-assistant {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  padding: 0;
+}
+.copilot-only .assistant-window {
+  width: 100%;
+  max-width: none;
+  height: 100dvh;
+  border-radius: 0;
+  border: 0;
+}
+.copilot-only .assistant-launcher,
+.copilot-only .assistant-window > header > button:last-child {
+  display: none;
+}
+.standalone-profile {
+  padding: 22px;
+}
+.standalone-profile .profile-editor {
+  margin: 0 auto;
+}
+
+.driver-truck-photo {
+  height: 130px;
+  position: relative;
+  overflow: hidden;
+  margin: 16px 20px 0;
+  border-radius: 12px;
+}
+.driver-truck-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 75% 55%;
+}
+.driver-truck-photo span {
+  position: absolute;
+  bottom: 10px;
+  left: 12px;
+  color: white;
+  background: #122d27b0;
+  border-radius: 5px;
+  padding: 5px 8px;
+  font-size: 10px;
+}
+
+.chat-contact-search {
+  display: block;
+  padding: 14px;
+  border-bottom: 1px solid var(--border);
+}
+.chat-contact-search input {
+  width: 100%;
+  border: 1px solid var(--border);
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 11px;
+}
+.table-toolbar {
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.table-toolbar > input[type='date'] {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px;
+  font-size: 12px;
+  background: white;
+}
+
+/* Keep the compact launcher clear of management actions and the driver's SOS. */
+.assistant-launcher span {
+  display: none;
+}
+.vehicle-card-bottom .row-actions {
+  margin-right: 72px;
+}
+.fleet-table th:last-child,
+.fleet-table td:last-child {
+  padding-right: 115px;
+}
+.driver-app .topbar-profile {
+  display: flex;
+}
+.driver-app .floating-assistant {
+  bottom: 190px;
+}
+.driver-app .assistant-window {
+  height: min(580px, calc(100dvh - 285px));
+}
+.copilot-only .floating-assistant {
+  bottom: 0;
+}

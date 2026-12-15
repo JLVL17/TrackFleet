@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "TrackFleet",
+    "slug": "trackfleet-mobile",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "trackfleet",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.trackfleet.demo",
+      "infoPlist": {
+        "NSAppTransportSecurity": {
+          "NSAllowsLocalNetworking": true
+        }
+      }
+    },
+    "android": {
+      "package": "com.trackfleet.demo",
+      "allowBackup": false
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "sounds": [
+            "./assets/sos.wav"
+          ],
+          "defaultChannel": "operations"
+        }
+      ],
+      [
+        "expo-audio",
+        {
+          "microphonePermission": false,
+          "recordAudioAndroid": false,
+          "enableBackgroundPlayback": false
+        }
+      ],
+      "expo-status-bar",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ],
+      "./plugins/withReleaseSigning.cjs",
+      "expo-asset"
+    ],
+    "web": {
+      "bundler": "metro",
+      "name": "TrackFleet · Administrador y conductor"
+    }
+  }
+}

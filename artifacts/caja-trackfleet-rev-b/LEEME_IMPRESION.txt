@@ -1,0 +1,100 @@
+TRACKFLEET - CAJA REV B - 160 x 110 x 45 mm
+
+CONTENIDO
+01_base_con_aberturas.stl      Base de 160 x 110 x 42 mm.
+02_tapa.stl                   Tapa de 160 x 110 x 6 mm, incluido labio.
+03_bandeja_universal.stl       Bandeja de 136 x 86 x 2,4 mm.
+04_base_cerrada_para_perforar.stl  Alternativa a 01, sin aberturas de puertos.
+trackfleet_piezas_mm.3mf       Tres piezas separadas con unidades mm explicitas.
+trackfleet_rev_B.scad         Fuente editable en OpenSCAD.
+plano_acotado_A3_rev_B.pdf     Dos hojas A3, vistas principales a escala 1:1.
+plano_hoja_1_A3.svg / plano_hoja_2_A3.svg  Planos vectoriales editables.
+verificacion_geometrica.json  Resultado de comprobaciones de las mallas.
+vista_explotada.png           Vista de las geometrías reales de los STL.
+referencia_original_rev_A.svg Plano proporcionado por el usuario.
+
+QUE IMPRIMIR
+Una base (01 O 04), una tapa 02 y una bandeja 03.
+Importar STL como milimetros, al 100%. STL no guarda la unidad internamente.
+3MF si guarda mm y contiene modelos, sin un perfil de impresora preconfigurado.
+Su disposicion completa ocupa 330 x 206 mm. En camas menores, separar las piezas
+en el laminador y preparar una placa de impresion por pieza. La mayor mide
+160 x 110 mm. Eliminar cualquier escalado automatico al importar.
+
+ORIENTACION
+Cada STL tiene su punto inferior en z=0 y ya esta orientado para imprimir.
+Base con fondo en la cama y boca hacia arriba.
+Tapa con cara exterior en la cama y labio de centrado hacia arriba.
+Bandeja con cara plana inferior en la cama y avellanados hacia arriba.
+La tapa se invierte al montar. Montada suma 3 mm sobre la base de 42 mm.
+
+AJUSTES DE PARTIDA
+Boquilla 0,4 mm, capas 0,20 mm, 4 perimetros y relleno 25-35%.
+Las paredes y el fondo nominales son 3 mm.
+ASA es un material candidato para cabina caliente. Ajustar temperaturas,
+ventilacion, recinto y adhesion al perfil del material y de la impresora.
+Los techos de los puertos horizontales de la base 01 pueden necesitar soportes.
+La base 04 se imprime cerrada y permite perforar despues con las piezas reales.
+El labio deja 0,30 mm por lado; medir el ajuste en la impresora utilizada.
+Los agujeros FDM pueden salir pequenos; comprobar diametros antes del montaje.
+Los STL y el 3MF se abren en Cura, PrusaSlicer, OrcaSlicer o Bambu Studio.
+Generar el G-code con el perfil de TU impresora, material y boquilla.
+
+TORNILLERIA PROPUESTA
+4 tornillos de cierre M3 x 10 con cabeza baja de diametro <=6 mm y alto <=1,8 mm.
+4 tornillos de bandeja M3 x 8, avellanados 90 grados, cabeza <=6 mm, al ras.
+Pilotos ciegos nominales de 2,6 mm para roscado directo M3 en plastico.
+Ensayar agarre y par con el material elegido; evitar forzar los pilares.
+Si el tornillo disponible tiene otra cabeza o longitud, ajustar el SCAD.
+
+CIRCUITO Y BATERIA
+El SVG original especifica PCB de referencia de 144 x 94 mm, pero no aporta
+un plano de taladros de esa PCB ni las dimensiones de placas comerciales.
+La bandeja universal tiene ranuras para bridas o soportes aislantes.
+Las posiciones de sus cuatro tornillos fijan la bandeja a la caja.
+No representan taladros confirmados de la PCB. Montar las cabezas al ras.
+La PCB de referencia se centra en x=8..152, y=8..102, a z=12.
+Con PCB de 1,6 mm, su cara superior queda a z=13,6. El labio baja hasta z=39.
+Las bridas y fijaciones deben dejar espacio a pistas, soldaduras y componentes.
+La bateria bajo bandeja dispone de una envolvente propuesta de 80 x 50 x 6 mm,
+incluido el aislante. Mantenerla sujeta sin comprimirla y aislarla de soldaduras.
+El volumen vertical entre fondo y bandeja es 6,6 mm; se reserva 0,6 de holgura.
+La capacidad de 5000 mAh no confirma ese tamano. Si la bateria es mas gruesa,
+no cerrar a presion. Ajustar altura o distribucion antes de imprimir la caja.
+
+ABERTURAS PROPUESTAS
+Origen x=0,y=0 en la esquina frontal izquierda de la base; z=0 en el suelo.
+Frente y=0: SOS diam.16,4 en x=25; LED diam.3,2 en x=65,82,99,116.
+Entrada de alimentacion centrada x=140, ventana 14,4 x 10,4.
+Posterior y=110: SMA diam.6,5 en x=30,80,130.
+Todos estos puertos tienen centro z=22,5. Verificar roscas y conectores reales.
+Mantener libres los cuerpos del pulsador, conectores y coaxiales dentro de
+la caja. El SVG original dibuja los puertos esquematicamente y pide verificar
+los taladros segun lo adquirido. Los diametros y holguras de Rev B son nominales.
+
+MEJORAS FRENTE AL PLANO DE REFERENCIA
+Cierre de cuatro tornillos con pilotos ciegos que preservan el fondo.
+Tapa con labio de centrado y alivios alrededor de los pilares.
+Pilares de bandeja separados de los pilares de cierre.
+Bandeja desmontable, ranuras de fijacion y cabezas avellanadas al ras.
+Esquinas exteriores R4 y unidades de modelado mm.
+Base alternativa sin taladros para adaptar los conectores comprados.
+
+VERIFICACION
+Se revisaron los STL exportados: mallas cerradas, orientacion consistente,
+volumen positivo y un cuerpo conectado por pieza. Dimensiones montadas
+160 x 110 x 45 mm. Se comprobaron intersecciones nulas entre base, tapa y bandeja.
+Esta verificacion geometrica no sustituye una prueba de impresion y montaje
+con el circuito real. No se realizaron ensayos IP, termicos ni de vibracion.
+
+PLANO
+Imprimir el PDF en A3 al 100%, sin ajustar a pagina. La segunda hoja incluye
+una regla de control de 100 mm. Las cotas expresan la geometria nominal CAD;
+la tolerancia obtenida depende de la calibracion y del material.
+
+EDITAR / REGENERAR
+Abrir trackfleet_rev_B.scad en OpenSCAD y cambiar part a base, closed_base,
+lid o tray. F6 para calcular la geometria y exportar STL. Algunos taladros y
+posiciones son propios del formato 160 x 110 y requieren ajustar sus listas
+si cambias el tamano exterior. Conservar holguras y revisar colisiones.
+El generador Python del repositorio esta en hardware/caja/generate.py.

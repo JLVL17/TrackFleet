@@ -1,0 +1,10 @@
+node_modules/
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+*.tsbuildinfo
+
+# Generated from app.json and config plugins by Expo Prebuild / EAS.
+/android/
+/ios/

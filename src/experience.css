@@ -1,0 +1,339 @@
+:root {
+  --surface: #fff;
+  --surface-soft: #f2f5f4;
+  --ink: #253440;
+  --ink-muted: #66756f;
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --surface: #1b292f;
+  --surface-soft: #22353c;
+  --ink: #e3ece9;
+  --ink-muted: #a8bcb5;
+  --border: #35474d;
+  --muted: #a8bcb5;
+  --green: #72cbaa;
+  background: #101b20;
+  color: var(--ink);
+}
+:root[data-theme='dark'] body {
+  background: #101b20;
+  color: var(--ink);
+}
+[data-theme='dark'] :is(h1, h2, h3, h4, .simulation-live-bar strong) {
+  color: var(--ink);
+}
+[data-theme='dark']
+  :is(
+    .topbar,
+    .notifications-popover,
+    .metric-card,
+    .monitor-section,
+    .activity-card,
+    .content-card,
+    .route-card,
+    .modal,
+    .toast,
+    .fleet-panel,
+    .fleet-vehicle-card,
+    .chat-layout,
+    .message,
+    .message-composer,
+    .assistant-answer,
+    .assistant-window,
+    .login-panel,
+    .driver-phone,
+    .driver-trip-card,
+    .driver-profile-card,
+    .settings-account,
+    .driver-sos-dock,
+    .driver-bottom-nav,
+    .admin-mobile-nav,
+    .simulation-console,
+    .notification-status,
+    .hardware-map-panel
+  ) {
+  background: var(--surface);
+  color: var(--ink);
+  border-color: var(--border);
+}
+[data-theme='dark']
+  :is(
+    .message-list,
+    .simulation-live-bar,
+    .simulation-playback,
+    .simulation-readout,
+    .simulation-footnote,
+    .simulation-disconnected,
+    .settings-note,
+    .cargo-info,
+    .operational-connectivity,
+    .fleet-panel-footer,
+    .map-footer,
+    .assistant-privacy,
+    .copilot-question,
+    .copilot-suggestions button,
+    .secondary-button,
+    .context-switch,
+    .context-switch button.active,
+    .setting-symbol,
+    .driver-stage,
+    .vehicle-list-item,
+    .vehicle-list-item:hover,
+    .vehicle-list-item.selected,
+    .session-role,
+    .incident-card.resolved,
+    thead,
+    table th
+  ) {
+  background: var(--surface-soft);
+  color: var(--ink);
+  border-color: var(--border);
+}
+[data-theme='dark']
+  :is(
+    input:not([type='checkbox']):not([type='radio']),
+    select,
+    textarea,
+    .search-input,
+    .filter-select,
+    .map-controls,
+    .map-layer,
+    .geographic-map-actions
+  ) {
+  background: var(--surface-soft);
+  color: var(--ink);
+  border-color: var(--border);
+}
+[data-theme='dark']
+  :is(
+    .breadcrumbs strong,
+    .metric-value,
+    .metric-card strong,
+    .activity-row strong,
+    .vehicle-list-item strong,
+    .chat-contact-list strong,
+    .chat-main > header,
+    .form-label,
+    .editor-form label,
+    .profile-name,
+    .copilot-welcome h3,
+    .settings-section h3,
+    table td
+  ) {
+  color: var(--ink);
+}
+[data-theme='dark']
+  :is(
+    .muted,
+    .copilot-welcome p,
+    .copilot-welcome small,
+    .copilot-exchange time,
+    .setting-row p,
+    .metric-label,
+    .page-heading p,
+    .vehicle-list-item p,
+    .form-label small,
+    .logout-button
+  ) {
+  color: var(--ink-muted);
+}
+[data-theme='dark']
+  :is(
+    td,
+    th,
+    .activity-row,
+    .assistant-window > form,
+    .message-composer,
+    .chat-contact-list,
+    .fleet-tabs,
+    .settings-section
+  ) {
+  border-color: var(--border);
+}
+[data-theme='dark'] .primary-button {
+  color: #10281f;
+}
+[data-theme='dark'] .incident-card {
+  background: #39282c;
+  border-color: #9c5656;
+}
+[data-theme='dark'] .inline-error {
+  background: #39282c;
+  color: #ffb6af;
+}
+[data-theme='dark'] .icon-button:hover {
+  background: #ffffff16;
+}
+[data-theme='dark']
+  :is(
+    .chat-contact-list strong,
+    .chat-thread > header,
+    .metric-top,
+    .section-bar,
+    .route-details,
+    .fleet-vehicle-card h3,
+    .settings-card label,
+    .editor-form label,
+    .form-grid label
+  ) {
+  color: var(--ink);
+}
+[data-theme='dark']
+  :is(.map-vehicle-popup, .geographic-vehicle-card, .map-legend, .map-legend-popover) {
+  background: var(--surface);
+  color: var(--ink);
+}
+[data-theme='dark'] .metric-icon {
+  background: var(--surface-soft);
+}
+[data-theme='dark'] .expanded-map {
+  border-color: var(--surface);
+}
+.theme-toggle {
+  color: var(--green);
+  border-radius: 50%;
+}
+.theme-toggle:hover {
+  transform: rotate(12deg);
+}
+.sidebar-pin {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #c4d2cb;
+  padding: 10px 12px;
+  margin-top: 18px;
+  font-size: 11px;
+  white-space: nowrap;
+  border: 1px solid #ffffff24;
+  border-radius: 8px;
+}
+.sidebar-pin[aria-pressed='true'] {
+  background: #ffffff18;
+  color: #ffd2b0;
+}
+/* Keep a compact icon rail as a discoverable pointer and keyboard target. */
+@media (min-width: 701px) {
+  .app:not(.driver-app) .main-shell {
+    margin-left: 72px;
+  }
+  .sidebar {
+    width: 72px;
+    padding-inline: 16px;
+    overflow-x: hidden;
+    transition:
+      width 0.22s ease,
+      box-shadow 0.22s ease;
+  }
+  .sidebar:hover,
+  .sidebar:focus-within,
+  .sidebar.pinned {
+    width: 252px;
+    box-shadow: 12px 0 36px #071a242b;
+  }
+  .sidebar .brand > span:last-child,
+  .sidebar .workspace-button,
+  .sidebar .nav-caption,
+  .sidebar .nav-link > span,
+  .sidebar .sidebar-bottom,
+  .sidebar .sidebar-pin > span {
+    display: none;
+  }
+  .sidebar:is(:hover, :focus-within, .pinned) .brand > span:last-child,
+  .sidebar:is(:hover, :focus-within, .pinned) .nav-caption,
+  .sidebar:is(:hover, :focus-within, .pinned) .nav-link > span,
+  .sidebar:is(:hover, :focus-within, .pinned) .sidebar-bottom,
+  .sidebar:is(:hover, :focus-within, .pinned) .sidebar-pin > span {
+    display: block;
+  }
+  .sidebar:is(:hover, :focus-within, .pinned) .workspace-button {
+    display: flex;
+  }
+  .sidebar nav {
+    margin-top: 14px;
+  }
+  .sidebar .nav-link {
+    white-space: nowrap;
+    padding: 12px 10px;
+  }
+  .sidebar .sidebar-pin {
+    padding: 10px;
+  }
+  .sidebar:not(:hover):not(:focus-within):not(.pinned) nav a {
+    font-size: 0;
+  }
+  .app:has(.sidebar.pinned) .main-shell {
+    margin-left: 252px;
+  }
+}
+@media (max-width: 700px) {
+  .sidebar-pin {
+    display: none;
+  }
+}
+.copilot-mode-notice {
+  margin: 6px 0 0 25px;
+  color: var(--muted);
+  font-size: 10px;
+}
+.copilot-routing-hint {
+  padding: 0 16px 8px;
+  font-size: 10px;
+  color: var(--muted);
+}
+.copilot-thinking {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.thinking-dots {
+  display: inline-flex;
+  gap: 3px;
+}
+.thinking-dots i {
+  width: 5px;
+  height: 5px;
+  background: currentColor;
+  border-radius: 50%;
+  animation: thinking 1s infinite alternate;
+}
+.thinking-dots i:nth-child(2) {
+  animation-delay: 0.2s;
+}
+.thinking-dots i:nth-child(3) {
+  animation-delay: 0.4s;
+}
+@keyframes thinking {
+  to {
+    opacity: 0.25;
+    transform: translateY(-3px);
+  }
+}
+.assistant-window {
+  animation: assistant-enter 0.2s ease-out;
+}
+@keyframes assistant-enter {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+.icon-button,
+.copilot-suggestions button {
+  transition:
+    background-color 0.18s,
+    transform 0.18s;
+}
+.copilot-suggestions button:not(:disabled):hover {
+  transform: translateY(-2px);
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "units": "mm",
+  "assembled_dimensions": [
+    160.0,
+    110.0,
+    45.0
+  ],
+  "revision": "C",
+  "port_center_z_mm": 30.5,
+  "tray_underside_z_mm": 17.6,
+  "battery_max_envelope_mm": [
+    80,
+    60,
+    12
+  ],
+  "battery_tray_gap_mm": 2.1,
+  "pcb_reference_mm": [
+    144,
+    94,
+    1.6
+  ],
+  "pcb_top_z_mm": 21.6,
+  "lid_clearance_per_side": 0.3,
+  "lid_base_intersection_mm3": 3.2348251274893006e-13,
+  "tray_base_intersection_mm3": 4.489924294718336e-15,
+  "parts": {
+    "01_base_con_aberturas": {
+      "dimensions_mm": [
+        160.0,
+        110.0,
+        42.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 119231.80114569531,
+      "triangles": 9434
+    },
+    "02_tapa": {
+      "dimensions_mm": [
+        160.0,
+        110.0,
+        6.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 54367.7973152385,
+      "triangles": 3854
+    },
+    "03_bandeja_universal": {
+      "dimensions_mm": [
+        136.0,
+        86.0,
+        2.4000000953674316
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 27396.547099664323,
+      "triangles": 5210
+    },
+    "04_base_cerrada_para_perforar": {
+      "dimensions_mm": [
+        160.0,
+        110.0,
+        42.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 120621.97615125992,
+      "triangles": 5942
+    }
+  }
+}

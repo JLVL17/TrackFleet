@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-05",
+  "revision": "E",
+  "hardware_tests_performed": false,
+  "stl_physical_print_performed": false,
+  "web_build": "passed",
+  "expo_typescript": "passed",
+  "automated_tests_passed": 13,
+  "firmware": {
+    "vehicle_esp32": {
+      "build": "passed",
+      "bin_bytes": 822864,
+      "sha256": "897f90b7df7c666fb676e01399430ce7c9e1007ac1a84c13f0c9dfe463e349dd"
+    },
+    "base_esp8266": {
+      "build": "passed",
+      "bin_bytes": 285504,
+      "sha256": "2b47ad6b99bc029b600fbd66b8f24390f4a9d4198648a31072aaccc54106e5f9"
+    }
+  }
+}

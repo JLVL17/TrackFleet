@@ -1,0 +1,29 @@
+{
+  "01_base_demo": {
+    "dimensions_mm": [
+      120.0,
+      80.0,
+      30.0
+    ],
+    "watertight": true,
+    "volume_mm3": 43727.81878496789,
+    "triangles": 3412
+  },
+  "02_tapa_demo": {
+    "dimensions_mm": [
+      120.0,
+      80.0,
+      4.0
+    ],
+    "watertight": true,
+    "volume_mm3": 19899.03323046418,
+    "triangles": 1622
+  },
+  "assembled_mm": [
+    120,
+    80,
+    32
+  ],
+  "lid_clearance_per_side_mm": 0.3,
+  "base_lid_intersection_mm3": 6.861130688931832e-14
+}

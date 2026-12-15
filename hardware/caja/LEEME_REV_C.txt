@@ -1,0 +1,84 @@
+TRACKFLEET / TF-MEC-003 / REV C / 05-12-2026
+CAJA DE CABINA: 160 x 110 x 45 mm CERRADA
+
+PARA EL TALLER DE IMPRESION
+Imprimir UNA base 01 + UNA tapa 02 + UNA bandeja 03.
+La base 04 cerrada es ALTERNATIVA a 01 para perforar con conectores reales.
+No imprimir ambas bases para un mismo equipo.
+01: 160 x 110 x 42 mm. 02: 160 x 110 x 6 mm incluyendo labio interior.
+03: 136 x 86 x 2,4 mm. Montada, la tapa agrega 3 mm a la base.
+El volumen exterior no incluye boton, prensaestopa ni antenas salientes.
+
+STL: importar en mm, escala 100%, sin ajuste automatico a la cama.
+3MF: unidades mm explicitas; solo modelos, sin perfil de impresora.
+Disposicion 3MF: 330 x 206 mm. En camas menores separar los tres objetos
+y preparar placas independientes. La mayor pieza ocupa 160 x 110 mm.
+No se entrega G-code: depende de la impresora, boquilla y material del taller.
+
+ORIENTACION Y AJUSTES DE PARTIDA
+Base: fondo plano en cama, boca arriba. Tapa: exterior en cama, labio arriba.
+Bandeja: cara inferior en cama, avellanados arriba. Los STL ya apoyan en z=0.
+Boquilla 0,4; capa 0,20; 4 perimetros; relleno 25-35%; paredes/fondo 3 mm.
+ASA es candidato para cabina caliente; aplicar perfil del fabricante.
+Revisar soportes locales en techos de los puertos horizontales de base 01.
+Base 04 permite perforar despues. No rellenar de soportes los pilotos ciegos.
+Holgura del labio: 0,30 mm por lado. Revisar contraccion y diametros FDM.
+Comprobar encaje en seco y agarre de tornillos antes de colocar electronica.
+
+MONTAJE Y COORDENADAS
+Origen: esquina frontal izquierda, x=0,y=0; z=0 en fondo exterior.
+Cierre: 4 M3 x 10 de cabeza baja, diametro <=6 y altura <=1,8 mm.
+Bandeja: 4 M3 x 8 avellanados 90 grados, cabeza <=6 mm, al ras.
+Pilotos ciegos diametro 2,6 mm; roscado directo en plastico, probar par.
+Centros cierre: (5,5),(155,5),(5,105),(155,105).
+Centros bandeja: (16,16),(144,16),(16,94),(144,94).
+Bandeja montada: desplazar x=12,y=12,z=17,6. Cara superior z=20.
+PCB de referencia 144 x 94 x 1,6 mm: x=8..152,y=8..102,z=20..21,6.
+No hay plano confirmado de taladros de la PCB; usar apoyos aislantes y
+ranuras universales para sujetarla sin contacto con pistas ni soldaduras.
+Reservar <=15 mm de altura de componentes sobre la PCB; respetar ademas
+los cuerpos internos del SOS, conectores y cables. Validar distribucion real.
+Bateria: envolvente TOTAL maxima 80 x 60 x 12 mm incluyendo PCM y aislante.
+Ubicacion x=40..120,y=25..85,z=3,5..15,5; holgura hasta bandeja 2,1 mm.
+Sujetar sin comprimir. No ubicar soldaduras ni tornillos contra la celda.
+
+PUERTOS: TODOS CENTRADOS A z=30,5 mm
+Frente y=0: SOS x=25, diametro16,4; LED x=65/82/99/116, diametro3,2.
+Prensaestopa M12 x 1,5 en x=140, agujero diametro12,4.
+Posterior y=110: SMA x=30/80/130, diametro6,5.
+Tapa: alivio interior en labio, x=13..37,y=3..10, para cuerpo del SOS.
+Los agujeros corresponden a una propuesta nominal: comprobar piezas compradas,
+tuercas y roscas utiles en pared de 3 mm. Si difieren, usar base cerrada 04.
+
+ALCANCE DE ESTA ENTREGA
+Los STL son finales de esta revision mecanica del prototipo, no de un
+dispositivo electronico certificado ni de una PCB de fabricacion terminada.
+El inventario adjunto identifica modelos confirmados y selecciones pendientes.
+NO se supone que todas las placas comerciales DevKit caben en esta carcasa.
+No hay Gerbers, ensayos termicos, de vibracion, de sellado IP ni prueba fisica
+de impresion/montaje. La tapa es atornillada, sin junta de estanqueidad.
+Validar fijacion de la caja al vehiculo por separado; no hay orejas externas.
+La bateria no tiene modelo electrico aprobado. El ejemplo Soldered 333288
+sirve SOLO para tamano; 1C no cumple el requisito original >=3C.
+
+DOCUMENTOS Y COMPROBACIONES
+plano_taller_rev_C_A3.pdf: dos hojas tecnicas; imprimir A3, 100%, sin ajustar.
+Regla de control 100 mm en hoja 2. SVG editables de ambas hojas incluidos.
+componentes_y_montaje.pdf / componentes_modelos_medidas.csv: inventario y fuentes.
+verificacion_geometrica.json: STL reabiertos, cerrados, volumen positivo,
+normales consistentes y un solo cuerpo por pieza; sin colisiones base/tapa/
+bandeja ni con envolventes de PCB y bateria. Cotas nominales, no tolerancias
+garantizadas de una impresora sin calibrar.
+caja_montada.png y vista_explotada.png: vistas de las mallas STL reales.
+
+CAMBIOS RESPECTO A REV B
+Reserva de bateria aumentada a 80 x 60 x 12, bandeja elevada a z=17,6.
+Puertos subidos de z=22,5 a z=30,5 para liberar PCB y pulsador.
+Entrada rectangular cambiada por prensaestopa M12, agujero diametro12,4.
+Alivio del labio para SOS y plano de taller monocromo con cotas/ordenadas.
+No mezclar piezas ni medidas de revisiones anteriores.
+
+FUENTES EDITABLES
+trackfleet_rev_C.scad: OpenSCAD, elegir part base / closed_base / lid / tray.
+F6 y exportar STL. El generador Python y dibujo estan en hardware/caja/.
+Revisar nuevamente colisiones si cambia altura, espesor o distribucion.

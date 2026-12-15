@@ -1,0 +1,24 @@
+{
+  "01_BASE_TRACKFLEET_E.stl": {
+    "dimensions_mm": [
+      160.0,
+      110.0,
+      38.0
+    ],
+    "watertight": true,
+    "single_body": true,
+    "volume_mm3": 77033.64122330282,
+    "sha256": "4f8e27bff5942b348ba0217b17d9615dca57ce4d7075fa4efa9e42f861651ca0"
+  },
+  "02_TAPA_TRACKFLEET_E.stl": {
+    "dimensions_mm": [
+      160.0,
+      110.0,
+      4.0
+    ],
+    "watertight": true,
+    "single_body": true,
+    "volume_mm3": 36235.03275964384,
+    "sha256": "f9a66d11bf1c815ff2d6d3118ed885247988afc9c5ee342f083cf3feb2b96af5"
+  }
+}

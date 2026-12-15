@@ -1,0 +1,24 @@
+TRACKFLEET E / LISTA FINAL DE IMPRESION
+IMPRIMIR EXACTAMENTE:
+1 unidad 01_BASE_TRACKFLEET_E.stl (160 x 110 x 38 mm).
+1 unidad 02_TAPA_TRACKFLEET_E.stl (160 x 110 x 4 mm incluido labio).
+Conjunto cerrado 160 x 110 x 40 mm, sin componentes/tornillos salientes.
+
+UNIDADES mm. ESCALA 100%. No escalar automaticamente para llenar la cama.
+Base con fondo en cama y boca arriba; tapa con exterior en cama y labio arriba.
+PLA para presentacion interior. Boquilla 0,4 mm, capa 0,20 mm, 3 perimetros,
+relleno 15-20%. Revisar soportes locales bajo techos de puertos horizontales.
+Holgura de tapa 0,30 mm por lado; revisar contraccion del material/impresora.
+Desbarbar/repasar agujeros si salen pequenos. Comprobar encaje en seco.
+4 tornillos M3 x 8, cabeza exterior, rosca directa en pilotos de 2,6 mm.
+No requiere tuercas ni insertos; ensayar agarre sin forzar los pilares.
+
+Usuario confirma pulsador panel 16 mm y LED 5 mm. Puertos nominales:
+SOS diametro16,4; LED diametro5,2; USB pasacable14x10; posterior diametro6,5.
+El puerto posterior admite paso aislado del hilo de antena, no exige SMA.
+Mini protoboard de 170 puntos: una de 830 puntos no cabe en la distribucion.
+
+No hay otra base alternativa en esta carpeta. No imprimir piezas antiguas
+Rev C/D ni una bandeja. La base receptora USB se monta fuera de esta caja.
+No se incluye G-code: el taller debe laminar para su impresora/material.
+Geometria verificada digitalmente; falta prueba fisica de impresion/montaje.
